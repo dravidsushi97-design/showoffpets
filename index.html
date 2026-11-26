@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Showoff Pets | Exotic Ornamental Fish, Chennai</title>
+  <meta name="description" content="Showoff Pets: licensed importer of exotic ornamental fish in Chennai. Koi, exotic fish, food and accessories, plus custom aquarium and koi pond design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement bar -->
+  <div class="announce">
+    <div class="announce__track">
+      <span>Licensed importer &amp; exporter of ornamental fish</span><i>◆</i>
+      <span>Orders &amp; enquiries on WhatsApp only</span><i>◆</i>
+      <span>Custom aquarium &amp; koi pond design in Chennai</span><i>◆</i>
+      <span>Licensed importer &amp; exporter of ornamental fish</span><i>◆</i>
+      <span>Orders &amp; enquiries on WhatsApp only</span><i>◆</i>
+      <span>Custom aquarium &amp; koi pond design in Chennai</span><i>◆</i>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Showoff Pets home">
+        <span class="logo__mark"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#logo-fish"/></svg></span>
+        <span class="logo__text">showoff<span>pets</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#shop">Shop fish</a>
+        <a href="#categories">Koi</a>
+        <a href="#services">Aquarium &amp; ponds</a>
+        <a href="#care">Fish care</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" aria-label="Search" data-open-search>
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Open order list" data-open-cart>
+          <svg viewBox="0 0 24 24"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a class="btn btn--wa btn--sm header__wa" data-wa="Hi Showoff Pets! I have a question." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" class="wa-ico"><use href="#wa"/></svg> WhatsApp
+        </a>
+        <button class="icon-btn menu-btn" aria-label="Menu" id="menuBtn">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: layered underwater scene -->
+    <section class="hero">
+      <div class="hero__rays" aria-hidden="true"></div>
+      <div class="bubbles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <span class="pill"><span class="dot"></span> Licensed ornamental fish importer · Chennai</span>
+          <h1>Exotic fish that make your tank <em>the showstopper.</em></h1>
+          <p class="lead">We import, breed and hand-pick koi and exotic fish, then help you build the aquarium or pond they deserve.</p>
+          <div class="hero__ctas">
+            <a href="#shop" class="btn btn--primary btn--lg">Shop live fish
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#services" class="btn btn--glass btn--lg">Design my aquarium</a>
+          </div>
+          <ul class="hero__trust">
+            <li><b>Licensed</b><small>importer &amp; exporter</small></li>
+            <li><b>In-house</b><small>breeding in Chennai</small></li>
+            <li><b>Expert</b><small>care guidance</small></li>
+          </ul>
+        </div>
+
+        <div class="hero__stage reveal" data-parallax-root>
+          <div class="ring ring--1" data-depth="0.02"></div>
+          <div class="ring ring--2" data-depth="0.03"></div>
+          <div class="porthole" data-depth="0.05">
+            <div class="porthole__water">
+              <div class="caustics"></div>
+              <div class="swim swim--1" data-fish="kohaku"></div>
+              <div class="swim swim--2" data-fish="ogon"></div>
+              <div class="swim swim--3" data-fish="showa"></div>
+              <div class="plants"><span></span><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="float float--product" data-depth="0.1">
+            <div class="float__thumb" data-fish="kohaku" data-fish-mini></div>
+            <div><small>Kohaku Koi · 4–5 in</small><b>₹1,200</b></div>
+            <button class="mini-add" data-add="p1" data-variant="1" aria-label="Add Kohaku Koi to order">+</button>
+          </div>
+          <div class="float float--badge" data-depth="0.13">
+            <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <div><b>Healthy stock</b><small>quarantined before sale</small></div>
+          </div>
+          <div class="float float--tag" data-depth="0.08">🐟 New arrivals weekly</div>
+        </div>
+      </div>
+      <!-- Layered waves -->
+      <svg class="waves" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+        <path class="wave wave--1" d="M0 90 C 240 40 480 140 720 90 S 1200 40 1440 90 V160 H0Z"/>
+        <path class="wave wave--2" d="M0 110 C 260 70 500 150 760 110 S 1220 70 1440 115 V160 H0Z"/>
+        <path class="wave wave--3" d="M0 130 C 300 100 560 160 820 128 S 1240 105 1440 135 V160 H0Z"/>
+      </svg>
+    </section>
+
+    <!-- Trust marquee -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip__track">
+        <span>Licensed importer</span><i>✦</i><span>Koi specialists</span><i>✦</i><span>Bred in Chennai</span><i>✦</i><span>Aquarium &amp; pond design</span><i>✦</i><span>Expert care guidance</span><i>✦</i>
+        <span>Licensed importer</span><i>✦</i><span>Koi specialists</span><i>✦</i><span>Bred in Chennai</span><i>✦</i><span>Aquarium &amp; pond design</span><i>✦</i><span>Expert care guidance</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">Shop by collection</span>
+            <h2>Dive into our collections</h2>
+          </div>
+          <a href="#shop" class="link-arrow">View all fish →</a>
+        </div>
+        <div class="cats">
+          <a href="#shop" class="cat cat--koi reveal" data-filter-link="koi">
+            <div class="cat__art" data-fish="showa"></div>
+            <div class="cat__label"><h3>Koi</h3><span>Kohaku, Showa, Ogon and more</span></div>
+            <span class="cat__go">→</span>
+          </a>
+          <a href="#shop" class="cat cat--exotic reveal" data-filter-link="exotic">
+            <div class="cat__art" data-fish="discus"></div>
+            <div class="cat__label"><h3>Exotic fish</h3><span>Imported rarities</span></div>
+            <span class="cat__go">→</span>
+          </a>
+          <a href="#shop" class="cat cat--bred reveal" data-filter-link="bred">
+            <div class="cat__art" data-fish="betta"></div>
+            <div class="cat__label"><h3>Bred in Chennai</h3><span>Acclimatised to local water</span></div>
+            <span class="cat__go">→</span>
+          </a>
+          <a href="#shop" class="cat cat--care reveal" data-filter-link="care">
+            <div class="cat__art cat__art--product" data-product-art="pellets"></div>
+            <div class="cat__label"><h3>Food &amp; care</h3><span>Feeds, conditioners and remedies</span></div>
+            <span class="cat__go">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section section--tint" id="shop">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">In the tanks now</span>
+            <h2>Fresh arrivals &amp; favourites</h2>
+          </div>
+          <div class="chips" role="tablist" aria-label="Filter products">
+            <button class="chip is-active" data-filter="all">All</button>
+            <button class="chip" data-filter="koi">Koi</button>
+            <button class="chip" data-filter="exotic">Exotic</button>
+            <button class="chip" data-filter="bred">Bred in Chennai</button>
+            <button class="chip" data-filter="care">Food &amp; care</button>
+          </div>
+        </div>
+        <div class="products" id="products"></div>
+        <div class="stock-note reveal">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <p>Live stock changes every week. Add fish to your order list and we'll confirm availability, size and delivery on WhatsApp before you pay.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services: layered banner -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow">Design &amp; build</span>
+          <h2>Aquariums and koi ponds, designed for you</h2>
+          <p class="muted sub">From a living-room centrepiece to a backyard koi pond, we plan, build and stock it, then help you keep it thriving.</p>
+        </div>
+        <div class="services">
+          <article class="service service--aqua reveal">
+            <div class="service__layer service__layer--1" aria-hidden="true"></div>
+            <div class="service__layer service__layer--2" aria-hidden="true"></div>
+            <div class="service__tank" aria-hidden="true">
+              <div class="tank">
+                <div class="tank__water">
+                  <div class="caustics"></div>
+                  <div class="swim swim--s1" data-fish="discus"></div>
+                  <div class="swim swim--s2" data-fish="betta"></div>
+                  <div class="plants"><span></span><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="service__copy">
+              <span class="eyebrow eyebrow--light">Aquarium setup</span>
+              <h3>Custom aquarium design</h3>
+              <ul class="ticks">
+                <li>Tank, filtration and lighting planned to your space</li>
+                <li>Aquascaping with plants, rock and wood</li>
+                <li>Stocked with compatible, healthy fish</li>
+              </ul>
+              <a class="btn btn--primary" data-wa="Hi Showoff Pets! I'd like a consultation for a custom aquarium setup." target="_blank" rel="noopener">Book a free consultation</a>
+            </div>
+          </article>
+          <article class="service service--pond reveal">
+            <div class="service__layer service__layer--1" aria-hidden="true"></div>
+            <div class="service__layer service__layer--2" aria-hidden="true"></div>
+            <div class="service__tank" aria-hidden="true">
+              <div class="pond">
+                <div class="pond__water">
+                  <div class="caustics"></div>
+                  <div class="swim swim--p1" data-fish="kohaku"></div>
+                  <div class="swim swim--p2" data-fish="ogon"></div>
+                  <span class="lily lily--1"></span><span class="lily lily--2"></span>
+                </div>
+              </div>
+            </div>
+            <div class="service__copy">
+              <span class="eyebrow eyebrow--light">Koi ponds</span>
+              <h3>Koi pond design &amp; build</h3>
+              <ul class="ticks">
+                <li>Pond layout, depth and filtration designed for koi</li>
+                <li>Bio-filters, pumps and water features</li>
+                <li>Hand-selected koi to fill it</li>
+              </ul>
+              <a class="btn btn--gold" data-wa="Hi Showoff Pets! I'm interested in a koi pond design." target="_blank" rel="noopener">Plan my koi pond</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How ordering works -->
+    <section class="section section--deep" id="how">
+      <svg class="waves waves--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0 H1440 V50 C 1200 100 960 20 720 60 S 240 110 0 50Z" fill="var(--sand)"/>
+      </svg>
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow eyebrow--light">How ordering works</span>
+          <h2>From our tanks to yours</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n">01</span><h3>Pick your fish</h3><p>Browse and add fish, food or accessories to your order list.</p></li>
+          <li class="step reveal"><span class="step__n">02</span><h3>Send on WhatsApp</h3><p>Your list is sent to us in one tap. We confirm stock, size and price.</p></li>
+          <li class="step reveal"><span class="step__n">03</span><h3>Packed with care</h3><p>Fish are packed in oxygenated bags for a calm, safe journey.</p></li>
+          <li class="step reveal"><span class="step__n">04</span><h3>Settle them in</h3><p>We guide you through acclimatisation so they thrive from day one.</p></li>
+        </ol>
+        <div class="center reveal">
+          <a class="btn btn--wa btn--lg" data-wa="Hi Showoff Pets! I'd like to place an order." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="wa-ico"><use href="#wa"/></svg> Start an order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planner -->
+    <section class="section section--tight" id="planner">
+      <div class="container">
+        <div class="quiz reveal">
+          <div>
+            <span class="eyebrow">2-minute planner</span>
+            <h2>Planning a new setup?</h2>
+            <p>Tell us what you have in mind and we'll suggest fish, equipment and a design on WhatsApp.</p>
+          </div>
+          <form class="quiz__form" id="planForm">
+            <label>I'm planning a
+              <select name="type"><option>Home aquarium</option><option>Office / showroom aquarium</option><option>Koi pond</option><option>Upgrade to my existing tank</option></select>
+            </label>
+            <label>Size
+              <select name="size"><option>Small (up to 2 ft)</option><option>Medium (2–4 ft)</option><option>Large (4 ft+)</option><option>Not sure yet</option></select>
+            </label>
+            <label>Fish I like
+              <select name="fish"><option>Koi</option><option>Exotic / rare fish</option><option>Colourful community fish</option><option>Need suggestions</option></select>
+            </label>
+            <button type="submit" class="btn btn--primary">Get my plan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care hub -->
+    <section class="section" id="care">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">Fish care hub</span>
+            <h2>Healthy fish, clear water, happy you</h2>
+          </div>
+          <a href="https://www.youtube.com/@showoffpets" target="_blank" rel="noopener" class="btn btn--dark">
+            <svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></svg> Watch on YouTube
+          </a>
+        </div>
+        <div class="features">
+          <article class="feature reveal" style="--bg:#DDF4F1">
+            <div class="feature__icon">🩺</div>
+            <h3>Fish health</h3>
+            <p>Spot signs of stress and disease early, and know what to do next.</p>
+          </article>
+          <article class="feature reveal" style="--bg:#E3EEFF">
+            <div class="feature__icon">💧</div>
+            <h3>Tank maintenance</h3>
+            <p>Water changes, filter care and testing routines that keep water crystal clear.</p>
+          </article>
+          <article class="feature reveal" style="--bg:#FFEBDD">
+            <div class="feature__icon">🧪</div>
+            <h3>Remedies</h3>
+            <p>The right treatment for common problems, with dosage guidance from our team.</p>
+          </article>
+          <article class="feature feature--cta reveal">
+            <h3>Fish looking unwell?</h3>
+            <p>Send us a photo or video on WhatsApp and we'll help you work out what's wrong.</p>
+            <a class="btn btn--wa" data-wa="Hi Showoff Pets! I need help with my fish's health." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="wa-ico"><use href="#wa"/></svg> Ask an expert
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social -->
+    <section class="section section--tint section--tight">
+      <div class="container social">
+        <div class="social__card social__card--ig reveal">
+          <div class="social__layer" aria-hidden="true"></div>
+          <span class="eyebrow eyebrow--light">Instagram</span>
+          <h3>See what's new in the tanks</h3>
+          <p>New arrivals, setups we've built and fish worth showing off.</p>
+          <a href="https://www.instagram.com/showoffpets/" target="_blank" rel="noopener" class="btn btn--light">Follow @showoffpets</a>
+        </div>
+        <div class="social__card social__card--yt reveal">
+          <div class="social__layer" aria-hidden="true"></div>
+          <span class="eyebrow eyebrow--light">YouTube</span>
+          <h3>Care guides &amp; tank tours</h3>
+          <p>Learn fish health, maintenance and remedies from our team.</p>
+          <a href="https://www.youtube.com/@showoffpets" target="_blank" rel="noopener" class="btn btn--light">Subscribe on YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tight">
+      <div class="container faq-wrap">
+        <div class="reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Good questions</h2>
+          <p class="muted">Can't find your answer? Message us. We reply on WhatsApp.</p>
+          <a class="btn btn--wa" data-wa="Hi Showoff Pets! I have a question." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="wa-ico"><use href="#wa"/></svg> Chat with us</a>
+        </div>
+        <div class="faq reveal">
+          <details open><summary>How do I place an order?</summary><p>Add items to your order list and tap "Send order on WhatsApp". We'll confirm availability, final price and delivery or pickup with you there.</p></details>
+          <details><summary>Are the prices on the site final?</summary><p>Prices are a guide. Live fish are priced by size and grade, so we confirm the exact price on WhatsApp before you pay.</p></details>
+          <details><summary>Do you deliver outside Chennai?</summary><p>Message us your location on WhatsApp and we'll tell you what's possible for live fish to your area.</p></details>
+          <details><summary>Can you help with a sick fish?</summary><p>Yes. Send us photos or a short video on WhatsApp and our team will suggest the right remedy and care steps.</p></details>
+          <details><summary>Do you design koi ponds for homes?</summary><p>Yes. We design and build koi ponds and custom aquariums. Book a free consultation on WhatsApp to get started.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section section--tight" id="contact">
+      <div class="container">
+        <div class="news reveal">
+          <div class="news__layer news__layer--1" aria-hidden="true"></div>
+          <div class="news__layer news__layer--2" aria-hidden="true"></div>
+          <div class="swim swim--cta" data-fish="ogon" aria-hidden="true"></div>
+          <span class="eyebrow eyebrow--light">Talk to us</span>
+          <h2>Ready to make your tank the showstopper?</h2>
+          <p>Orders, availability, setups and care questions. It all happens on WhatsApp.</p>
+          <div class="hero__ctas hero__ctas--center">
+            <a class="btn btn--wa btn--lg" data-wa="Hi Showoff Pets! I'd like to know what's in stock." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="wa-ico"><use href="#wa"/></svg> Message us on WhatsApp</a>
+            <a href="#shop" class="btn btn--glass btn--lg">Browse fish</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#" class="logo logo--light"><span class="logo__mark"><svg viewBox="0 0 40 40"><use href="#logo-fish"/></svg></span><span class="logo__text">showoff<span>pets</span></span></a>
+        <p class="muted-light">Licensed importer and exporter of ornamental fish. Breeding, aquarium design and koi ponds in Chennai, India.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/showoffpets/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.youtube.com/@showoffpets" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></svg></a>
+          <a data-wa="Hi Showoff Pets!" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" class="wa-ico"><use href="#wa"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Shop</h4><a href="#shop" data-filter-link="koi">Koi</a><a href="#shop" data-filter-link="exotic">Exotic fish</a><a href="#shop" data-filter-link="bred">Bred in Chennai</a><a href="#shop" data-filter-link="care">Food &amp; care</a></div>
+      <div><h4>Services</h4><a href="#services">Aquarium setup</a><a href="#services">Koi pond design</a><a href="#care">Fish health help</a><a href="#how">How ordering works</a></div>
+      <div><h4>Visit</h4><p class="muted-light">Chennai, Tamil Nadu<br/><span class="placeholder-note">Add store address &amp; hours</span></p></div>
+    </div>
+    <div class="container footer__bottom">
+      <small>© <span id="year"></span> Showoff Pets. All rights reserved.</small>
+      <small><a href="#">Privacy</a> · <a href="#">Terms</a></small>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-float" data-wa="Hi Showoff Pets!" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" class="wa-ico"><use href="#wa"/></svg></a>
+
+  <!-- Order drawer -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart" aria-label="Order list" aria-hidden="true">
+    <div class="drawer__head">
+      <h3>Your order list <span id="cartHeadCount"></span></h3>
+      <button class="icon-btn" data-close aria-label="Close order list"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="ship">
+      <p>✅ We confirm stock, final price and delivery on WhatsApp before you pay.</p>
+    </div>
+    <div class="drawer__body" id="cartItems"></div>
+    <div class="drawer__foot">
+      <div class="row"><span>Estimated total</span><b id="subtotal">₹0</b></div>
+      <small class="muted">Live fish prices vary by size and grade.</small>
+      <button class="btn btn--wa btn--block btn--lg" id="checkoutBtn"><svg viewBox="0 0 24 24" class="wa-ico"><use href="#wa"/></svg> Send order on WhatsApp</button>
+      <button class="btn btn--ghost btn--block" data-close>Keep browsing</button>
+    </div>
+  </aside>
+
+  <!-- Quick view modal -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__card" id="modalCard"></div>
+  </div>
+
+  <!-- Search -->
+  <div class="search" id="search" aria-hidden="true">
+    <div class="search__card">
+      <input type="search" id="searchInput" placeholder="Search koi, discus, food…" aria-label="Search products" />
+      <div id="searchResults" class="search__results"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <!-- Symbols -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo-fish" viewBox="0 0 40 40">
+      <path d="M8 20c4-7 12-10 20-7 3 1 5 4 6 7-1 3-3 6-6 7-8 3-16 0-20-7Z" fill="#fff"/>
+      <path d="M9 20 3 14c1 2 1 10 0 12Z" fill="#fff"/>
+      <circle cx="29" cy="18.5" r="1.8" fill="var(--koi)"/>
+      <path d="M17 15c2 2 2 8 0 10" stroke="var(--koi)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M9 8.2c.2-.4.5-.4.8-.4h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.5 2.4.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.3.5-.1.8-.7 1.5-1.5 1.6-1 .2-2.3-.1-4-1.3-1.6-1.2-2.6-2.7-2.9-3.6-.3-1-.1-2 .3-3Z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <script src="app.js"></script>
+</body>
+</html>
